@@ -1,0 +1,48 @@
+import { Level } from "@/types";
+
+export const levels: Level[] = [
+  {
+    id: 1,
+    slug: "foundation",
+    title: "Foundation",
+    description: "Pahami dasar-dasar Operational Technology, komponen industri, dan model arsitektur Purdue.",
+    color: "green",
+    icon: "🏭",
+    totalModules: 5,
+    totalHours: 8,
+    certificate: "OT Foundations",
+  },
+  {
+    id: 2,
+    slug: "intermediate",
+    title: "Intermediate",
+    description: "Dalami protokol industri, pemrograman PLC, arsitektur jaringan OT, dan visibility aset.",
+    color: "blue",
+    icon: "⚙️",
+    totalModules: 6,
+    totalHours: 14,
+    certificate: "OT Practitioner",
+  },
+  {
+    id: 3,
+    slug: "advanced",
+    title: "Advanced",
+    description: "Kuasai konvergensi IT/OT, IIoT, cloud OT, digital twin, dan high availability.",
+    color: "purple",
+    icon: "🔬",
+    totalModules: 6,
+    totalHours: 12,
+    certificate: "OT Advanced",
+  },
+  {
+    id: 4,
+    slug: "security",
+    title: "OT Security",
+    description: "Pelajari ancaman OT modern, framework keamanan, deteksi serangan, dan incident response.",
+    color: "red",
+    icon: "🛡️",
+    totalModules: 9,
+    totalHours: 18,
+    certificate: "OT Security Specialist",
+  },
+];
